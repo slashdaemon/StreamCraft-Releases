@@ -38,10 +38,26 @@ directly without a launcher.
 
 ## Which file do I download?
 
-Each release attaches one JAR per (Minecraft version × loader × platform). Pick the file matching
-your Minecraft version and loader, then your OS:
+Pick the files for your Minecraft version and loader (`-neoforge` in the name for NeoForge, `-forge`
+for Forge 1.20.1, neither for Fabric), then:
 
-**Your OS is the first thing in the file name** (from v0.24.0 — older releases put it at the end):
+| Your computer | File |
+|---------------|------|
+| **Windows, Mac with Apple Silicon, Linux (x86_64)** | the main file, with no OS in its name — e.g. `streamcraft-0.39.0+mc1.21.1.jar` |
+| **Mac with an Intel chip** | `streamcraft-mac-x64-…` |
+| **Linux on ARM64** | `streamcraft-linux-arm64-…` |
+
+The main file is the one the Modrinth and CurseForge apps install, so on Windows, Apple Silicon Macs
+and Linux x86_64 the apps pick the right file. If you put the main file on an Intel Mac or Linux on
+ARM, StreamCraft tells you which file you need.
+
+This applies to every Minecraft version from **v0.39.0** (Minecraft 1.21.1 from v0.38.1).
+
+<details>
+<summary>Older releases: one file per operating system</summary>
+
+Before that, each file was built for one OS, and the OS is the first thing in the file name (from
+v0.24.0; older releases put it at the end):
 
 | Your OS | File starts with |
 |---------|------------------|
@@ -51,22 +67,27 @@ your Minecraft version and loader, then your OS:
 | **macOS (Apple Silicon)** | `streamcraft-mac-arm64-…` |
 | **macOS (Intel)** | `streamcraft-mac-x64-…` |
 
-NeoForge users: pick the file with `-neoforge` in the name; on Forge 1.20.1, pick `-forge`.
+On those releases the Modrinth and CurseForge apps always install the **Windows** (`pc`) file, so
+Mac and Linux players have to download their OS's file by hand.
 
-> **Mac and Linux players, read this.** Neither the Modrinth app nor the CurseForge app can pick a
-> file by operating system — both always install the *primary* file for a release, which is the
-> **Windows** (`pc`) build. If you install through either app, you will get the Windows jar and
-> StreamCraft will fail to start its capture stack. Download your OS's file from this page (or from
-> the version's file list on Modrinth) and drop it into your `mods` folder by hand.
+</details>
 
 ## What's in a release
 
-**110 JARs** per release — 22 (Minecraft band × loader) combinations × 5 platforms, plus one extra:
+**70 JARs** per release (from v0.39.0):
 
-- 11 Fabric bands (1.20.1 → 26.3) + 10 NeoForge bands (1.20.6 → 26.3) + 1 Forge band (1.20.1)
-- × 5 platforms each: `windows`, `linux`, `linux-aarch64`, `macos-arm64`, `macos-x86_64`
-- plus an `-android-aarch64` variant of the 26.1 Fabric band (for the TBS Android launcher), so a
-  full release attaches 111 files
+- 22 (Minecraft version × loader) combinations: 11 Fabric (1.20.1 → 26.3), 10 NeoForge
+  (1.20.6 → 26.3) and Forge 1.20.1
+- × 3 files each: the main file, `mac-x64` and `linux-arm64`
+- plus 4 Android files (`streamcraft-android-arm64-…` and `-x64-…` for 26.1.2 and 26.2 Fabric), for
+  the TBS Android launcher
+
+Sizes, from v0.39.0: the main file is about 61–65 MB, `mac-x64` about 25–29 MB, `linux-arm64` about
+18–22 MB. (v0.38.1's 1.21.1 main file was about 88–91 MB; v0.39.0 removed Gesture Detection and
+the library it ran on.)
+
+Releases before v0.39.0 attached 5 files per combination (110 JARs plus Android; 1.21.1 had the
+main file from v0.38.1).
 
 ## License & terms
 
