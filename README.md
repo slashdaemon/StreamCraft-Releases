@@ -20,7 +20,7 @@ directly without a launcher.
 
 | Channel | Best for |
 |---------|----------|
-| [Modrinth](https://modrinth.com/mod/streamcraft-live) | Prism / launcher install with auto-update (Fabric + Quilt + NeoForge) |
+| [Modrinth](https://modrinth.com/mod/streamcraft-live) | Prism / launcher install with auto-update (Fabric + Quilt + NeoForge + Forge 1.20.1) |
 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/streamcraft-live) | CurseForge App |
 | [GitHub Releases](https://github.com/slashdaemon/StreamCraft-Releases/releases) | Manual install / pinning a specific build |
 
@@ -29,12 +29,13 @@ directly without a launcher.
 - **Fabric** (also loads under **Quilt**): 1.20.1, 1.20.5, 1.21.1, 1.21.2, 1.21.4, 1.21.6, 1.21.9,
   1.21.11, **26.1.x**, **26.2** (Vulkan line), and **26.3**.
 - **NeoForge:** 1.20.6, 1.21.1, 1.21.2/1.21.3, 1.21.4, 1.21.6/1.21.8, 1.21.9/1.21.10, 1.21.11,
-  **26.1.x**, **26.2**, and **26.3**. The 26.2 and 26.3 NeoForge files are published as **beta**.
+  **26.1.x**, **26.2**, and **26.3**.
 - **Forge (MinecraftForge 47.x):** **1.20.1 only** — the Forge modpack LTS line. That same file also
   loads on NeoForge 1.20.1.
 
-> **Multiplayer only.** StreamCraft must be installed on **both the client and the dedicated
-> server**, and both must run the **same version**.
+> **On a server, install StreamCraft on the server and on every player's game.** Single-player and
+> LAN worlds work too. When you update, **update the players first, then the server**: a newer game
+> can join an older server, but an older game may be refused by a newer server.
 
 ## Which file do I download?
 
@@ -43,7 +44,7 @@ for Forge 1.20.1, neither for Fabric), then:
 
 | Your computer | File |
 |---------------|------|
-| **Windows, Mac with Apple Silicon, Linux (x86_64)** | the main file, with no OS in its name — e.g. `streamcraft-0.39.0+mc1.21.1.jar` |
+| **Windows, Mac with Apple Silicon, Linux (x86_64)** | the main file, with no OS in its name — e.g. `streamcraft-0.43.0+mc1.21.1.jar` |
 | **Mac with an Intel chip** | `streamcraft-mac-x64-…` |
 | **Linux on ARM64** | `streamcraft-linux-arm64-…` |
 
